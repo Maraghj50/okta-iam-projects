@@ -1,10 +1,11 @@
 # Secret files - never upload these
 .env
 .env.*
+*.rtf
+key.env.rtf
 
 # Python
 __pycache__/
 *.pyc
 *.pyo
 .DS_Store
-key.env.rtf
